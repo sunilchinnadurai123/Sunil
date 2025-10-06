@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research – Hi‑Spec Lab</title>
+  <meta name="description" content="Research areas: spectral unmixing, anomaly detection, domain adaptation in hyperspectral imaging.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true"></div>
+          <div class="brand-title">Hyperspectral (Hi‑Spec) Laboratory</div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div id="nav-links" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="people.html">People</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="publications.html">Publications</a>
+          <a href="news.html">News</a>
+          <a href="opportunities.html">Opportunities</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+    <section>
+      <h1>Research</h1>
+      <p class="meta">Problem → Approach → Results → Impact</p>
+    </section>
+
+    <section>
+      <div class="grid">
+        <article class="card span-12">
+          <h2>Spectral unmixing</h2>
+          <p class="prose"><strong>Problem:</strong> Mixed pixels obscure material composition. <strong>Approach:</strong> Physics‑aware and learning‑based unmixing. <strong>Results:</strong> Improved abundance estimation on benchmark scenes. <strong>Impact:</strong> Environment and agriculture monitoring.</p>
+        </article>
+        <article class="card span-12">
+          <h2>Anomaly detection</h2>
+          <p class="prose"><strong>Problem:</strong> Rare events are hard to detect in high‑dimensional spectra. <strong>Approach:</strong> Self‑supervised embeddings and robust detectors. <strong>Results:</strong> Higher AUC under distribution shift. <strong>Impact:</strong> Safety, hazard identification.</p>
+        </article>
+        <article class="card span-12">
+          <h2>Domain adaptation</h2>
+          <p class="prose"><strong>Problem:</strong> Models fail across sensors/sites. <strong>Approach:</strong> Unsupervised adaptation and spectral style transfer. <strong>Results:</strong> Consistent accuracy across datasets. <strong>Impact:</strong> Deployable remote sensing analytics.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="span-6"><strong>Hyperspectral (Hi‑Spec) Laboratory</strong></div>
+      <div class="span-6"><p class="meta">© <span id="year"></span> Hi‑Spec Lab</p></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+

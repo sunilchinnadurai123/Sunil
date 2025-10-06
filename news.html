@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News – Hi‑Spec Lab</title>
+  <meta name="description" content="News and updates from the Hyperspectral (Hi‑Spec) Laboratory.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true"></div>
+          <div class="brand-title">Hyperspectral (Hi‑Spec) Laboratory</div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div id="nav-links" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="people.html">People</a>
+          <a href="research.html">Research</a>
+          <a href="publications.html">Publications</a>
+          <a href="news.html" aria-current="page">News</a>
+          <a href="opportunities.html">Opportunities</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+    <section>
+      <h1>News</h1>
+      <p class="meta">Latest updates and highlights.</p>
+    </section>
+
+    <section id="cmu-visit">
+      <article class="card">
+        <div class="badge">International Collaboration</div>
+        <h2>Visit to Carnegie Mellon University (USA)</h2>
+        <p class="meta"><time datetime="2025-10">Oct 2025</time> · Pittsburgh, USA</p>
+        <p class="prose">We visited Carnegie Mellon University to explore collaborations in imaging spectroscopy and machine learning for remote sensing. Meetings with faculty and students focused on spectral unmixing, anomaly detection, and domain adaptation, and outlined joint projects and student exchanges.</p>
+        <p class="prose">This visit strengthens our international network and will lead to co‑authored publications and shared datasets.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="span-6"><strong>Hyperspectral (Hi‑Spec) Laboratory</strong></div>
+      <div class="span-6"><p class="meta">© <span id="year"></span> Hi‑Spec Lab</p></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+
